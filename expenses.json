@@ -1,0 +1,79 @@
+[
+  {
+    "id": 1,
+    "amount": 100.0,
+    "category": "food",
+    "description": "",
+    "date": "2025-10-31 09:42:40"
+  },
+  {
+    "id": 2,
+    "amount": 250.0,
+    "category": "groceries",
+    "description": "Weekly groceries",
+    "date": "2025-10-31 09:43:34"
+  },
+  {
+    "id": 3,
+    "amount": 1500.0,
+    "category": "utilities",
+    "description": "Electricity bill",
+    "date": "2025-10-31 09:43:39"
+  },
+  {
+    "id": 4,
+    "amount": 50.0,
+    "category": "transport",
+    "description": "Auto fare",
+    "date": "2025-10-31 09:43:41"
+  },
+  {
+    "id": 5,
+    "amount": 300.0,
+    "category": "entertainment",
+    "description": "Movie tickets",
+    "date": "2025-10-31 09:43:43"
+  },
+  {
+    "id": 6,
+    "amount": 800.0,
+    "category": "dining",
+    "description": "Restaurant dinner",
+    "date": "2025-10-31 09:43:45"
+  },
+  {
+    "id": 7,
+    "amount": 150.0,
+    "category": "health",
+    "description": "Gym membership",
+    "date": "2025-10-31 09:43:46"
+  },
+  {
+    "id": 8,
+    "amount": 75.0,
+    "category": "shopping",
+    "description": "Clothes shopping",
+    "date": "2025-10-31 09:43:48"
+  },
+  {
+    "id": 9,
+    "amount": 200.0,
+    "category": "books",
+    "description": "College textbooks",
+    "date": "2025-10-31 09:43:51"
+  },
+  {
+    "id": 10,
+    "amount": 120.0,
+    "category": "subscriptions",
+    "description": "OTT platform",
+    "date": "2025-10-31 09:43:53"
+  },
+  {
+    "id": 11,
+    "amount": 500.0,
+    "category": "insurance",
+    "description": "Health insurance premium",
+    "date": "2025-10-31 09:43:55"
+  }
+]
